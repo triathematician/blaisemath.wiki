@@ -11,13 +11,15 @@
 
 The utility method ``JGraphics.point`` creates a ``Graphic`` object that includes a point and an associated style. If you want to change the appearance of the point, initialize the point with an associated style:
 
-        canvas.addGraphic(JGraphics.point(new Point(100, 50), Styles.fillStroke(Color.yellow, Color.red)));
+        canvas.addGraphic(JGraphics.point(new Point(100, 50), 
+            Styles.fillStroke(Color.yellow, Color.red)));
 
 The utility method ``Styles.fillStroke`` creates an ``AttributeSet`` object, which encapsulates a set of style properties in a key-value map. *BlaiseGraphics* uses a standard set of style names that are closely aligned with the [SVG standard](http://www.w3.org/TR/SVG/). The ``fillStroke`` method creates a style object with attributes for ``fill`` and ``stroke``.
 
 To complete this example, let's add a rectangle around the two points:
 
-        canvas.addGraphic(JGraphics.path(new Rectangle(25, 25, 100, 50), Styles.strokeWidth(Color.blue, 2f)));
+        canvas.addGraphic(JGraphics.path(new Rectangle(25, 25, 100, 50),
+            Styles.strokeWidth(Color.blue, 2f)));
 
 When the canvas is rendered, it should appear as below:
 
