@@ -2,14 +2,18 @@
 
 *BlaiseGraphics* is a [scene graph](http://en.wikipedia.org/wiki/Scene_graph) and style library for creating interactive graphics in Java. It is intended to be as simple to use as possible.
 
-## Hello World Example
-
 This example assumes familiarity with setting up basic Swing UI's, as described in <https://docs.oracle.com/javase/tutorial/uiswing/components/frame.html>.
+
+## Hello World Example
 
 *BlaiseGraphics* includes a custom swing UI component ``JGraphicComponent`` that graphics are added to. Basic graphics can be created using the basic factory methods in the utility class ``JGraphics``. Here is how to create a canvas containing a simple graphic:
 
+        // set up JFrame or another component to host the canvas
+
         JGraphicComponent canvas = new JGraphicComponent();
         canvas.addGraphic(JGraphics.point(new Point(50, 50)));
+
+        // add canvas to another component
 
 The utility method ``JGraphics.point`` creates a ``Graphic`` object that includes a point and an associated style. If you want to change the appearance of the point, initialize the point with an associated style:
 
