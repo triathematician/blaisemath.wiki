@@ -1,4 +1,4 @@
 * [[Introduction|Home]]
 * [[Firestarter]]
 * [[BlaiseGraphics]]
- - [[Hello World|BlaiseGraphics#Hello World Example]]
+ - [[Hello World|BlaiseGraphics#hello-world-example]]
