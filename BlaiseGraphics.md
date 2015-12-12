@@ -30,3 +30,33 @@ To complete this example, let's add a rectangle around the two points:
 When the canvas is rendered, it should appear as below:
 
 ![Hello World Image](HelloWorld.png)
+
+## Modifying the Canvas
+
+The ``JGraphicComponent`` uses a default background color and supports limited interactivity by default. The canvas behavior can be easily customized in a few different ways:
+
+        // modify the canvas background color
+        canvas.setBackground(Color.black);
+
+        // enable pan and zoom mouse gestures
+        PanAndZoomHandler.install(canvas);
+
+The ``PanAndZoomHandler`` sets up a number of interactive functions:
+
+* Click and drag anywhere on the canvas to pan. (If ``Shift`` is pressed, restricts pan to horizontal or vertical.)
+* Use the mouse wheel to zoom in or out.
+* With ``Alt`` pressed, click and drag to draw a box to zoom to.
+
+## Selecting Graphics
+
+*BlaiseGraphics* supports basic selection mouse operations, but these must be enabled for both the canvas and the graphic being selected:
+
+        // allow user to select graphics
+        canvas.setSelectionEnabled(true);
+
+        // create a graphic to support selection
+        PrimitiveGraphic pg1 = JGraphics.point(new Point(50, 50));
+        pg1.setSelectionEnabled(true);
+        canvas.addGraphic(pg1);
+
+To select a graphic, hold down ``Ctrl`` and click on it, or drag a box around it. The graphic's appearance will change to show that it is selected. Holding down just ``Ctrl`` will toggle the selection. Holding down ``Ctrl+Shift`` will always deselect items, and holding down ``Ctrl+Alt`` will always select items.
