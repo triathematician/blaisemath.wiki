@@ -21,4 +21,4 @@ To complete this example, let's add a rectangle around the two points:
 
 When the canvas is rendered, it should appear as below:
 
-![Hello World Image](helloworld.png)
+![Hello World Image](HelloWorld.png)
