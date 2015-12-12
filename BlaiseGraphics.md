@@ -60,3 +60,13 @@ The ``PanAndZoomHandler`` sets up a number of interactive functions:
         canvas.addGraphic(pg1);
 
 To select a graphic, hold down ``Ctrl`` and click on it, or drag a box around it. The graphic's appearance will change to show that it is selected. Holding down just ``Ctrl`` will toggle the selection. Holding down ``Ctrl+Shift`` will always deselect items, and holding down ``Ctrl+Alt`` will always select items.
+
+To respond to selection events, add a listener to the canvas's *selection model*:
+
+        canvas.getSelectionModel().addPropertyChangeListener(
+                SetSelectionModel.SELECTION_PROPERTY, new PropertyChangeListener(){
+            @Override
+            public void propertyChange(PropertyChangeEvent evt) {
+                System.out.println(evt.getNewValue());
+            }
+        });
