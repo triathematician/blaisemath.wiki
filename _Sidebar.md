@@ -1,5 +1,6 @@
 * [[Introduction|Home]]
 * [[Firestarter]]
+ - [[Property Sheet Dialogs|Firestarter#creating-property-sheet-dialogs]]
 * [[BlaiseGraphics]]
  - [[Hello World|BlaiseGraphics#hello-world-example]]
  - [[Modifying the Canvas|BlaiseGraphics#modifying-the-canvas]]
