@@ -4,6 +4,8 @@
 
 ## Hello World Example
 
+This example assumes familiarity with setting up basic Swing UI's, as described in <https://docs.oracle.com/javase/tutorial/uiswing/components/frame.html>.
+
 *BlaiseGraphics* includes a custom swing UI component ``JGraphicComponent`` that graphics are added to. Basic graphics can be created using the basic factory methods in the utility class ``JGraphics``. Here is how to create a canvas containing a simple graphic:
 
         JGraphicComponent canvas = new JGraphicComponent();
