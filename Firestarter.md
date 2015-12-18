@@ -1,7 +1,7 @@
 # Firestarter User Guide
 
-## Creating Property Sheet Dialogs
-The most common use case for *firestarter* is creating and displaying basic property sheets for editing [Java beans](https://docs.oracle.com/javase/tutorial/javabeans/). Here is the basic code for this:
+## Editing Object Properties
+A *property sheet* is a table that can be used to edit the properties of a Java object. The most common use case for *firestarter* is creating and displaying basic property sheets for editing object properties. Here is the basic code for editing the properties of a *JLabel*:
 
         // set up UI elements with a parent window "window"
 
