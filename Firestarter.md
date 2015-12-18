@@ -16,7 +16,7 @@ The parameters of this static method include the parent window for the dialog, a
 
 ![Firestarter Property Sheet Example](FirestarterPropertySheet.png)
 
-If you want to limit what properties are being edited, you can provide a `Predicate` as a fourth argument:
+If you want to limit what properties are being edited, you can provide a `Predicate` as a fourth argument. (See [the wiki page on Google guava's functional programming support](https://github.com/google/guava/wiki/FunctionalExplained) for more on predicates.)
 
         PropertySheetDialog.show(this, true, jLabel1, new Predicate<String>(){
             @Override
@@ -26,5 +26,3 @@ If you want to limit what properties are being edited, you can provide a `Predic
         });
 
 ![Firestarter Property Sheet Example 2](FirestarterPropertySheet_Filtered.png)
-
-See [the wiki page on Google guava's functional programming support](https://github.com/google/guava/wiki/FunctionalExplained) for more on predicates.
