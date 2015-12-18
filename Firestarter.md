@@ -25,4 +25,6 @@ If you want to limit what properties are being edited, you can provide a `Predic
             }
         });
 
+![Firestarter Property Sheet Example 2](FirestarterPropertySheet_Filtered.png)
+
 See [the wiki page on Google guava's functional programming support](https://github.com/google/guava/wiki/FunctionalExplained) for more on predicates.
