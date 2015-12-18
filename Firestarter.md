@@ -26,3 +26,65 @@ If you want to limit what properties are being edited, you can provide a `Predic
         });
 
 ![Firestarter Property Sheet Example 2](FirestarterPropertySheet_Filtered.png)
+
+## Editing Other Property Sets
+
+Sometimes the properties you want users to edit are stored in other ways. In this case, you can create a custom instance of `com.googlecode.blaisemath.firestarter.PropertyModel`. Here is an example that can be used to edit properties within a map:
+
+    public class ExamplePropertyModel extends PropertyModelSupport {
+
+        /** Properties to edit */
+        public final List<String> props;
+        /** Types of the properties */
+        public final Map<String,Class> types;
+        /** Map being edited */
+        public final Map<String,Object> map;
+
+        public ExamplePropertyModel(Map<String, Class> types, Map<String, Object> map) {
+            this.props = new ArrayList<String>(types.keySet());
+            this.types = types;
+            this.map = map;
+        }
+
+        @Override
+        public int getSize() {
+            return props.size();
+        }
+
+        @Override
+        public String getElementAt(int index) {
+            return props.get(index);
+        }
+
+        @Override
+        public Class getPropertyType(int row) {
+            return types.get(props.get(row));
+        }
+
+        @Override
+        public boolean isWritable(int row) {
+            return true;
+        }
+
+        @Override
+        public Object getPropertyValue(int row) {
+            return map.get(props.get(row));
+        }
+
+        @Override
+        public void setPropertyValue(int row, Object value) {
+            map.put(props.get(row), value);
+        }
+
+    }
+
+To use this model, construct a map encoding the expected types, and a second map with the values to be edited.
+
+        Map<String,Class> typ = ImmutableMap.<String,Class>of(
+            "prop 1", Integer.class, "prop 2", Color.class, "prop 3", Double.class);
+        Map<String,Object> map = ImmutableMap.<String,Object>of(
+            "prop 1", 10, "prop 2", Color.white, "prop 3", 15.5);
+
+        PropertySheetDialog.show(this, true, map, new TestPropertyModel(typ, map));
+
+![Firestarter Property Sheet Example 3](FirestarterPropertySheet_Custom.png)
