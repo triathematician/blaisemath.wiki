@@ -15,3 +15,14 @@ The most common use case for *firestarter* is creating and displaying basic prop
 The parameters of this static method include the parent window for the dialog, a *modal* property indicating whether the dialog should be modal, and the object to be edited. When executed, this shows a dialog as shown below:
 
 ![Firestarter Property Sheet Example](FirestarterPropertySheet.png)
+
+If you want to limit what properties are being edited, you can provide a `Predicate` as a fourth argument:
+
+        PropertySheetDialog.show(this, true, jLabel1, new Predicate<String>(){
+            @Override
+            public boolean apply(String input) {
+                return Arrays.asList("foreground", "background", "text").contains(input);
+            }
+        });
+
+See [the wiki page on Google guava's functional programming support](https://github.com/google/guava/wiki/FunctionalExplained) for more on predicates.
