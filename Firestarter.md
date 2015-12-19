@@ -16,6 +16,8 @@ The parameters of this static method include the parent window for the dialog, a
 
 ![Firestarter Property Sheet Example](FirestarterPropertySheet.png)
 
+### Adding PropertySheet's to Other UI Components
+
 If you want to create a component to add elsewhere in the UI, instead of showing a dialog, use `PropertySheet sheet = PropertySheet.forBean(label);`
 
 ### Filtered Property Lists
