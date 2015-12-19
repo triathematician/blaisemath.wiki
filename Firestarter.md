@@ -16,6 +16,10 @@ The parameters of this static method include the parent window for the dialog, a
 
 ![Firestarter Property Sheet Example](FirestarterPropertySheet.png)
 
+If you want to create a component to add elsewhere in the UI, instead of showing a dialog, use `PropertySheet sheet = PropertySheet.forBean(label);`
+
+### Filtered Property Lists
+
 If you want to limit what properties are being edited, you can provide a `Predicate` as a fourth argument. (See [the wiki page on Google guava's functional programming support](https://github.com/google/guava/wiki/FunctionalExplained) for more on predicates.)
 
         PropertySheetDialog.show(this, true, jLabel1, new Predicate<String>(){
@@ -88,3 +92,16 @@ To use this model, construct a map encoding the expected types, and a second map
         PropertySheetDialog.show(this, true, map, new TestPropertyModel(typ, map));
 
 ![Firestarter Property Sheet Example 3](FirestarterPropertySheet_Custom.png)
+
+## Creating a Sidebar with Property Sheets
+
+There are a few additional UI classes that can help you construct a sidebar displaying multiple property sheets.
+
+        RollupPanel rollupPanel = new RollupPanel();
+        rollupPanel.add("Label Properties", PropertySheet.forBean(label));
+        rollupPanel.add("Rectangle Properties", PropertySheet.forBean(new Rectangle()));
+        // now add the rollupPanel to another component
+
+When you add a component to `com.googlecode.blaisemath.util.RollupPanel`, it is displayed inside a collapsible panel. Here is the result:
+
+![MPanel Example](MPanel.png)
