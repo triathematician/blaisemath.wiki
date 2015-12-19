@@ -2,6 +2,7 @@
 * [[Firestarter]]
  - [[Editing Object Properties|Firestarter#editing-object-properties]]
  - [[Editing Other Property Sets|Firestarter#editing-other-property-sets]]
+ - [[Creating a Sidebar with Property Sheets|Firestarter#creating-a-sidebar-with-property-sheets]]
 * [[BlaiseGraphics]]
  - [[Hello World|BlaiseGraphics#hello-world-example]]
  - [[Modifying the Canvas|BlaiseGraphics#modifying-the-canvas]]
