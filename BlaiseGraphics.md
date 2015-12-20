@@ -1,8 +1,6 @@
 # Using BlaiseGraphics
 
-*BlaiseGraphics* is a [scene graph](http://en.wikipedia.org/wiki/Scene_graph) and style library for creating interactive graphics in Java. It is intended to be as simple to use as possible.
-
-This example assumes familiarity with setting up basic Swing UI's, as described in <https://docs.oracle.com/javase/tutorial/uiswing/components/frame.html>.
+*BlaiseGraphics* is a [scene graph](http://en.wikipedia.org/wiki/Scene_graph) and style library for creating interactive graphics in Java. It is intended to be as simple to use as possible. This documentation assumes familiarity with setting up basic Swing UI's, as described in <https://docs.oracle.com/javase/tutorial/uiswing/components/frame.html>.
 
 ## Hello World Example
 
