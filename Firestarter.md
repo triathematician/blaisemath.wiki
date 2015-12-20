@@ -1,4 +1,5 @@
 # Firestarter User Guide
+*Firestarter* builds on Java's [bean customization API](https://docs.oracle.com/javase/tutorial/javabeans/advanced/customization.html), and provides simple user interface components for viewing and editing properties of objects.
 
 ## Editing Object Properties
 A *property sheet* is a table that can be used to edit the properties of a Java object. The most common use case for *firestarter* is creating and displaying basic property sheets for editing object properties. Here is the basic code for editing the properties of a *JLabel*:
