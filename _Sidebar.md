@@ -7,3 +7,4 @@
  - [[Hello World|BlaiseGraphics#hello-world-example]]
  - [[Modifying the Canvas|BlaiseGraphics#modifying-the-canvas]]
  - [[Selecting Graphics|BlaiseGraphics#selecting-graphics]]
+* [[Reference]]
