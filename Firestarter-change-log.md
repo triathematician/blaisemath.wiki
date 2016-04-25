@@ -1,4 +1,9 @@
 # Firestarter change log
 
-## 1.3.1 (TBR)
+## 1.3.0 (16-Jan-2016)
+- In `PropertySheetDialog`, removed constructors in favor of static methods `show` that create the dialog and make it visible in one step.
+- Improved appearance of show/hide button in `MPanel`.
+- Fix issue with conflicting modalities in nested dialogs.
+- Improved way default column widths in property sheets are set.
+- Property sheet based on LAF foreground and background colors.
 - A few minor code formatting and documentation updates.
