@@ -8,6 +8,7 @@
  + Removed `ImmutableAttributeSet` from public API (now package-private)
 - Add z-order sort methods to `GraphicUtils`
 - Add point selection flag to `DelegatingNodeLinkGraphic`
+- Added SPI for `Marker`, used now by `Markers.getAvailableMarkers()`
 - Add annotation `@SvgAttribute` to mark attributes aligned with SVG spec.
 - Can now cmd+drag on mouse for selection gestures.
 - Fix issue with `DelegatingPointSetGraphic` relating to how points were updated when only positions changed
