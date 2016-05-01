@@ -1,5 +1,16 @@
 # BlaiseGraphics change log
 
+## 2.3.0 (TBD)
+- 
+
+## 2.2.1 (1-May-2016)
+- Revised `AttributeSet` API to allow null values in `of()` constructors, to override parent defaults
+- `TextRenderer` supports use of string attributes for `text-anchor`: `start`, `middle`, or `end` and for `alignment-baseline`: `baseline`, `middle`, or `hanging`. This determines where an `AnchoredText` is rendered relative to its anchor point.
+- `MultilineTextRenderer` supports use of `text-anchor` and `alignment-baseline` as well, determining the position of the bounding box of the text relative to the anchor point.
+- Made computation of text line height in `TextRenderer` and `MultilineTextRenderer` platform-independent so bounding boxes are computed properly.
+- `TextRenderer` and `MultilineTextRenderer` use "fractional metrics" hint before drawing text for smoother zooming
+- Added utility methods to `Anchor` to help shifting anchor points for rectangles.
+
 ## 2.2.0 (23-Apr-2016)
 - Updated constructor and copy methods for `AttributeSet`
  + Removed constructor, clone, and `with()` methods from `AttributeSet`, replaced with static methods `create()`, `createWithParent()`, `copyOf()`, `flatCopyOf()`, and `of()`.
