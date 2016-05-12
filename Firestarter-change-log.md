@@ -1,5 +1,8 @@
 # Firestarter change log
 
+## 1.3.1 (11-May-2016)
+- [#105](/triathematician/blaisemath/issues/105) Add optional callback to `PropertySheetDialog` `show` factory methods.
+
 ## 1.3.0 (16-Jan-2016)
 - In `PropertySheetDialog`, removed constructors in favor of static methods `show` that create the dialog and make it visible in one step.
 - Improved appearance of show/hide button in `MPanel`.
