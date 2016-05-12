@@ -4,11 +4,11 @@
 - 
 
 ## 2.2.1 (1-May-2016)
-- [#100](/triathematician/blaisemath/issues/100) `TextRenderer` supports use of string attributes for `text-anchor`: `start`, `middle`, or `end` and for `alignment-baseline`: `baseline`, `middle`, or `hanging`. This determines where an `AnchoredText` is rendered relative to its anchor point.
-- [#100](/triathematician/blaisemath/issues/100) `MultilineTextRenderer` supports use of `text-anchor` and `alignment-baseline` as well, determining the position of the bounding box of the text relative to the anchor point.
-- [#101](/triathematician/blaisemath/issues/101) Revised `AttributeSet` API to allow null values in `of()` constructors, to override parent defaults
 - [#102](/triathematician/blaisemath/issues/102) [#103](/triathematician/blaisemath/issues/103) Made computation of text line height in `TextRenderer` and `MultilineTextRenderer` platform-independent so bounding boxes are computed properly.
 - [#102](/triathematician/blaisemath/issues/102) [#103](/triathematician/blaisemath/issues/103) `TextRenderer` and `MultilineTextRenderer` use "fractional metrics" hint before drawing text for smoother zooming
+- [#101](/triathematician/blaisemath/issues/101) Revised `AttributeSet` API to allow null values in `of()` constructors, to override parent defaults
+- [#100](/triathematician/blaisemath/issues/100) `TextRenderer` supports use of string attributes for `text-anchor`: `start`, `middle`, or `end` and for `alignment-baseline`: `baseline`, `middle`, or `hanging`. This determines where an `AnchoredText` is rendered relative to its anchor point.
+- [#100](/triathematician/blaisemath/issues/100) `MultilineTextRenderer` supports use of `text-anchor` and `alignment-baseline` as well, determining the position of the bounding box of the text relative to the anchor point.
 - Added utility methods to `Anchor` to help shifting anchor points for rectangles.
 
 ## 2.2.0 (23-Apr-2016)
