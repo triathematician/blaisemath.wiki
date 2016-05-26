@@ -6,6 +6,7 @@ Welcome to the *blaisemath* User Guide! This guide provides an overview of the m
 * [[BlaiseGraphics]]: Makes it easy to create, render, and interact with custom graphics.
 
 ## Change Logs
+* [[Firestarter change Log]]
 * [[BlaiseApp change log]]
 * [[BlaiseCommon change log]]
 * [[BlaiseGestures change log]]
@@ -17,4 +18,3 @@ Welcome to the *blaisemath* User Guide! This guide provides an overview of the m
 * [[BlaiseSVG change log]]
 * [[BlaiseVisometry change log]]
 * [[BlaiseWidgets change log]]
-* [[Firestarter change Log]]
