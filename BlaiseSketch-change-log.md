@@ -1,5 +1,7 @@
 # BlaiseSketch change log
 
+- **blaise-sketch** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-sketch/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-sketch)
+
 ## 0.3.0 (TBR)
 - Canvas has separate data model, making it easier for the user to change background color and canvas settings.
 - Can now set canvas bounds.
