@@ -1,5 +1,7 @@
 # Firestarter change log
 
+- **firestarter** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/firestarter/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/firestarter)
+
 ## 1.3.1 (11-May-2016)
 - [#105](/triathematician/blaisemath/issues/105) Add optional callback to `PropertySheetDialog` `show` factory methods.
 
