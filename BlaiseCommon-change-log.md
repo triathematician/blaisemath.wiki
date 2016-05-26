@@ -1,5 +1,7 @@
 # BlaiseCommon change log
 
+- **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
+
 ## 0.3.1 (11-May-2016)
 - [#106](/triathematician/blaisemath/issues/106) Add wheel delegate handling to `MouseEvents`
 
