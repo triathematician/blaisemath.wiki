@@ -1,5 +1,7 @@
 # BlaiseGraphics change log
 
+- **blaise-graphics** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics)
+
 ## 2.3.0 (TBD)
 - 
 
