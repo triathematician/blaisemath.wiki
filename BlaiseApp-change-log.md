@@ -2,7 +2,7 @@
 
 - **blaise-app** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-app/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-app)
 
-## 0.2.0-beta (xx-May-2016)
+## 0.2.0-beta (26-May-2016)
 - [#114](/triathematician/blaisemath/issues/114) Restructured format of menu yaml definition files:
   - Top-level keys for menubar/toolbar must be all caps: "MENUBAR" and "TOOLBAR".
   - MenuBar must contain a list rather than allowing a map.
