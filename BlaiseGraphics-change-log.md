@@ -5,6 +5,9 @@
 ## 2.3.0 (TBD)
 - 
 
+## 2.2.2 (18-May-2016)
+- [#108](/triathematician/blaisemath/issues/102) Fixed bug introduced in 2.2.1 causing MultilineTextRenderer to ignore "offset" style setting
+
 ## 2.2.1 (1-May-2016)
 - [#102](/triathematician/blaisemath/issues/102) [#103](/triathematician/blaisemath/issues/103) Made computation of text line height in `TextRenderer` and `MultilineTextRenderer` platform-independent so bounding boxes are computed properly.
 - [#102](/triathematician/blaisemath/issues/102) [#103](/triathematician/blaisemath/issues/103) `TextRenderer` and `MultilineTextRenderer` use "fractional metrics" hint before drawing text for smoother zooming
