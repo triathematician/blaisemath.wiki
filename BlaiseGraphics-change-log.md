@@ -5,6 +5,10 @@
 ## 2.3.0 (TBD)
 - 
 
+## 2.2.4 (13-Jun-2016)
+- [#118](/triathematician/blaisemath/issues/118) [#120](/triathematician/blaisemath/issues/120) Fix improper synchronization of points and edges when switching coordinate managers in `DelegatingPointSetGraphic` and `DelegatingEdgeSetGraphic`.
+- [#117](/triathematician/blaisemath/issues/117) [#121](/triathematician/blaisemath/issues/121) Migrate `AttributeSet` and related classes from `blaise-common` to `blaise-graphics`.
+
 ## 2.2.2 (18-May-2016)
 - [#108](/triathematician/blaisemath/issues/102) Fixed bug introduced in 2.2.1 causing MultilineTextRenderer to ignore "offset" style setting
 
