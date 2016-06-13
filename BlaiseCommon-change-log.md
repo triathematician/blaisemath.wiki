@@ -2,6 +2,9 @@
 
 - **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
 
+## 0.3.2 (13-Jun-2016)
+- [#117](/triathematician/blaisemath/issues/106) Migrate `AttributeSet` and related class from `blaise-graphics` to `blaise-common`.
+
 ## 0.3.1 (11-May-2016)
 - [#106](/triathematician/blaisemath/issues/106) Add wheel delegate handling to `MouseEvents`
 
