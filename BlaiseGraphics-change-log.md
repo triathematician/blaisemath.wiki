@@ -5,6 +5,10 @@
 ## 2.3.0 (TBD)
 - 
 
+## 2.2.5 (25-Aug-2016)
+- [#123](/triathematician/blaisemath/issues/123) `Styles` static `getX()` method patterns changed to `xOf()`
+- [#122](/triathematician/blaisemath/issues/122) `ShapeRenderer` supports dotted outlines.
+
 ## 2.2.4 (13-Jun-2016)
 - [#118](/triathematician/blaisemath/issues/118) [#120](/triathematician/blaisemath/issues/120) Fix improper synchronization of points and edges when switching coordinate managers in `DelegatingPointSetGraphic` and `DelegatingEdgeSetGraphic`.
 - [#117](/triathematician/blaisemath/issues/117) [#121](/triathematician/blaisemath/issues/121) Migrate `AttributeSet` and related classes from `blaise-common` to `blaise-graphics`.
