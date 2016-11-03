@@ -7,6 +7,7 @@
 
 ## 2.2.7 (3-Nov-2016)
 - [#136](/triathematician/blaisemath/issues/136) `AttributeSetAdapter` post-processes string decoding, so that certain fields like `fill` and `stroke` have more options for decoding colors.
+- [#133](/triathematician/blaisemath/issues/133) Moved some utility classes that were inside `Styles` to separate files (this might break some downstream code).
 - [#130](/triathematician/blaisemath/issues/130) Moved anchor utility code from `TextRenderer` to `Styles`
 
 ## 2.2.6 (18-Oct-2016)
