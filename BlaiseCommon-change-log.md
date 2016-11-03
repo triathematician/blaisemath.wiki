@@ -2,6 +2,12 @@
 
 - **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
 
+## [0.3.4](/triathematician/blaisemath/milestone/17) (3-Nov-2016)
+- [#135](/triathematician/blaisemath/issues/135) Added support for decoding `#RGB` strings to `Colors`.
+
+## [0.3.3](/triathematician/blaisemath/milestone/15) (18-Oct-2016)
+- [#125](/triathematician/blaisemath/issues/125) Added utilities in `BSwingUtilities` to focus cursor in textbox.
+
 ## 0.3.2 (13-Jun-2016)
 - [#117](/triathematician/blaisemath/issues/117) Migrate `AttributeSet` and related class from `blaise-graphics` to `blaise-common`.
 
