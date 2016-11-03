@@ -7,6 +7,7 @@
 
 ## 2.2.7 (3-Nov-2016)
 - [#136](/triathematician/blaisemath/issues/136) `AttributeSetAdapter` post-processes string decoding, so that certain fields like `fill` and `stroke` have more options for decoding colors.
+- [#130](/triathematician/blaisemath/issues/130) Moved anchor utility code from `TextRenderer` to `Styles`
 
 ## 2.2.6 (18-Oct-2016)
 - [#126](/triathematician/blaisemath/issues/126) Modified `WrappedTextRenderer` so that text is never cut off like `a...` if the text string is short.
