@@ -5,6 +5,12 @@
 ## 2.3.0 (TBD)
 - 
 
+## 2.2.7 (3-Nov-2016)
+- [#136](/triathematician/blaisemath/issues/136) `AttributeSetAdapter` post-processes string decoding, so that certain fields like `fill` and `stroke` have more options for decoding colors.
+
+## 2.2.6 (18-Oct-2016)
+- [#126](/triathematician/blaisemath/issues/126) Modified `WrappedTextRenderer` so that text is never cut off like `a...` if the text string is short.
+
 ## 2.2.5 (25-Aug-2016)
 - [#123](/triathematician/blaisemath/issues/123) `Styles` static `getX()` method patterns changed to `xOf()`
 - [#122](/triathematician/blaisemath/issues/122) `ShapeRenderer` supports dotted outlines.
