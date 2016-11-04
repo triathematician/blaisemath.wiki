@@ -5,9 +5,7 @@ These lists show the other packages that each package imports, not including tra
 
 **Tier 1**
 - `blaise-common`
-- `blaise-math`
-- `blaise-parser`
-- `firestarter`
+- `firestarter` [link](https://github.com/triathematician/firestarter)
 
 **Tier 2**
 - `blaise-app --> blaise-common, firestarter`
@@ -17,8 +15,6 @@ These lists show the other packages that each package imports, not including tra
 - `blaise-gestures --> blaise-graphics`
 - `blaise-graphtheory --> blaise-graphics`
 - `blaise-svg --> blaise-graphics`
-- `blaise-visometry --> blaise-graphics, blaise-math`
-- `blaise-widgets --> blaise-graphics`
 
 ### Tier 4
 - `blaise-sketch --> blaise-app, blaise-gestures, blaise-svg`
@@ -33,8 +29,3 @@ These lists show the downstream tree, indicating what is impacted when a library
  * `blaise-gestures <-- blaise-sketch` (2 of 3)
  * `blaise-graphtheory`
  * `blaise-svg <-- blaise-sketch` (3 of 3)
- * `blaise-visometry`
- * `blaise-widgets`
-
-**Starting with `blaise-math`:**
-- `blaise-visometry`
