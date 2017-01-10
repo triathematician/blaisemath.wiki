@@ -6,7 +6,6 @@ Welcome to the *blaisemath* User Guide! This guide provides an overview of the m
 * [[BlaiseSVG]]: Convert Blaise graphics to/from SVG.
 
 ## Change Logs
-* [[BlaiseApp change log]]
 * [[BlaiseCommon change log]]
 * [[BlaiseGestures change log]]
 * [[BlaiseGraphics change log]]
