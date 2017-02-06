@@ -5,10 +5,17 @@
 ## 2.3.0 (TBD)
 - 
 
-## 2.2.7 (3-Nov-2016)
-- [#136](/triathematician/blaisemath/issues/136) `AttributeSetAdapter` post-processes string decoding, so that certain fields like `fill` and `stroke` have more options for decoding colors.
-- [#133](/triathematician/blaisemath/issues/133) Moved some utility classes that were inside `Styles` to separate files (this might break some downstream code).
-- [#130](/triathematician/blaisemath/issues/130) Moved anchor utility code from `TextRenderer` to `Styles`
+## 2.2
+- [2.2.8](/triathematician/blaisemath/milestone/22?closed=1) (6-Feb-2017)
+ - Text rendering improvements
+- [2.2.7](/triathematician/blaisemath/milestone/22?closed=1) (3-Nov-2016)
+ - Style-related refactoring
+- [2.2.6]
+- [2.2.5]
+- [2.2.4]
+- [2.2.3]
+- [2.2.2]
+- [2.2.1]
 
 ## 2.2.6 (18-Oct-2016)
 - [#126](/triathematician/blaisemath/issues/126) Modified `WrappedTextRenderer` so that text is never cut off like `a...` if the text string is short.
