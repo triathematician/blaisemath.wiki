@@ -2,38 +2,38 @@
 
 - **blaise-graphics** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics)
 
-## 2.3.0 (TBD)
+### 2.3.0 (TBD)
 - 
 
-## 2.2
-- [2.2.12](/triathematician/blaisemath/milestone/29?closed=1)
+### 2.2
+#### [2.2.12](/triathematician/blaisemath/milestone/29?closed=1)
  - Implemented support for anchors with icon/image renderers
  - Fixed issue with multiline computations in WrappedTextRenderer
  - Added utility methods in Styles for working with anchors
-- [2.2.11](/triathematician/blaisemath/milestone/26?closed=1)
+#### [2.2.11](/triathematician/blaisemath/milestone/26?closed=1)
  - Bug fix with insets zoomToAll
-- [2.2.10](/triathematician/blaisemath/milestone/25?closed=1)
+#### [2.2.10](/triathematician/blaisemath/milestone/25?closed=1)
  - Added support for configurable insets with zoomToAll in JGraphicComponent
-- [2.2.9](/triathematician/blaisemath/milestone/24?closed=1)
+#### [2.2.9](/triathematician/blaisemath/milestone/24?closed=1)
  - Fixed zoom issue with zero width/height
  - Center wrapped text inside circle
-- [2.2.8](/triathematician/blaisemath/milestone/22?closed=1)
+#### [2.2.8](/triathematician/blaisemath/milestone/22?closed=1)
  - Text rendering improvements
-- [2.2.7](/triathematician/blaisemath/milestone/18?closed=1)
+#### [2.2.7](/triathematician/blaisemath/milestone/18?closed=1)
  - Style-related refactoring
-- [2.2.6](/triathematician/blaisemath/milestone/16?closed=1)
+#### [2.2.6](/triathematician/blaisemath/milestone/16?closed=1)
  - Improved `WrappedTextRenderer`
-- [2.2.5](/triathematician/blaisemath/milestone/14?closed=1)
+#### [2.2.5](/triathematician/blaisemath/milestone/14?closed=1)
  - Style-related refactoring
  - Changed `Styles` get pattern
-- [2.2.4](/triathematician/blaisemath/milestone/13?closed=1) (13-Jun-2016)
+#### [2.2.4](/triathematician/blaisemath/milestone/13?closed=1) (13-Jun-2016)
  - Fix point synchronization issue
  - Some code migration/refactoring
-- [2.2.2](/triathematician/blaisemath/milestone/6?closed=1) (18-May-2016)
+#### [2.2.2](/triathematician/blaisemath/milestone/6?closed=1) (18-May-2016)
  - Fix issue with style rendering
-- [2.2.1](/triathematician/blaisemath/milestone/4?closed=1) (1-May-2016)
+#### [2.2.1](/triathematician/blaisemath/milestone/4?closed=1) (1-May-2016)
  - Fixed issues with text rendering/anchoring
-- [2.2.0](/triathematician/blaisemath/milestone/3?closed=1) (23-Apr-2016)
+#### [2.2.0](/triathematician/blaisemath/milestone/3?closed=1) (23-Apr-2016)
  - Significant refactoring of `AttributeSet`
  - Graphics can be z-sorted in `GraphicUtils`
  - Improved `Marker` API
