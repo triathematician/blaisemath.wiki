@@ -6,9 +6,20 @@
 - 
 
 ## 2.2
-- [2.2.8](/triathematician/blaisemath/milestone/22?closed=1) (6-Feb-2017)
+- [2.2.12](/triathematician/blaisemath/milestone/29?closed=1)
+ - Implemented support for anchors with icon/image renderers
+ - Fixed issue with multiline computations in WrappedTextRenderer
+ - Added utility methods in Styles for working with anchors
+- [2.2.11](/triathematician/blaisemath/milestone/26?closed=1)
+ - Bug fix with insets zoomToAll
+- [2.2.10](/triathematician/blaisemath/milestone/25?closed=1)
+ - Added support for configurable insets with zoomToAll in JGraphicComponent
+- [2.2.9](/triathematician/blaisemath/milestone/24?closed=1)
+ - Fixed zoom issue with zero width/height
+ - Center wrapped text inside circle
+- [2.2.8](/triathematician/blaisemath/milestone/22?closed=1)
  - Text rendering improvements
-- [2.2.7](/triathematician/blaisemath/milestone/18?closed=1) (3-Nov-2016)
+- [2.2.7](/triathematician/blaisemath/milestone/18?closed=1)
  - Style-related refactoring
 - [2.2.6](/triathematician/blaisemath/milestone/16?closed=1)
  - Improved `WrappedTextRenderer`
