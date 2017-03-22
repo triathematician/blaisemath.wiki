@@ -2,6 +2,9 @@
 
 - **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
 
+## [0.3.5](/triathematician/blaisemath/milestone/30) (21-Mar-2017)
+- [#135](/triathematician/blaisemath/issues/173) Added `Anchor` utility method.
+
 ## [0.3.4](/triathematician/blaisemath/milestone/17) (3-Nov-2016)
 - [#135](/triathematician/blaisemath/issues/135) Added support for decoding `#RGB` strings to `Colors`.
 
