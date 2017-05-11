@@ -6,6 +6,13 @@
 - 
 
 ### 2.2
+#### [2.2.14](/triathematician/blaisemath/milestone/31?closed=1)
+ - Use proper font size in WrappedTextRenderer when automatically making text smaller
+ - Fixed uncaught exceptions with null primitives in graphics
+
+#### [2.2.13](/triathematician/blaisemath/milestone/32?closed=1)
+ - Null check in `Styles#getAnchor` method
+
 #### [2.2.12](/triathematician/blaisemath/milestone/29?closed=1)
  - Implemented support for anchors with icon/image renderers
  - Fixed issue with multiline computations in WrappedTextRenderer
