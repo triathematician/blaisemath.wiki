@@ -2,8 +2,9 @@
 
 - **blaise-graphics** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics)
 
-### 2.3.0 (TBD)
-- 
+### 2.3
+#### [2.3.0](/triathematician/blaisemath/milestone/5)
+ - *Work in progress*
 
 ### 2.2
 #### [2.2.14](/triathematician/blaisemath/milestone/31?closed=1)
