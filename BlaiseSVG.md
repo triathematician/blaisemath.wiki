@@ -18,7 +18,9 @@ SVGGraphicComponent comp = new SVGGraphicComponent(root);
 
 // now add this component to the UI
 ```
-Note that the SVG load command throws an exception if the SVG is invalid.
+Note that the SVG load command throws an exception if the SVG is invalid, so this code will need to be contained in a try-catch block. The result is as shown below (with the SVG bounding box shown in red for clarity).
+
+![Hello World SVG Image](HelloWorldSvg.png)
 
 `SVGGraphicComponent` also has a factory method that makes this even easier:
 ```java
@@ -33,6 +35,8 @@ String svg = "<svg viewBox=\"75 0 150 200\" height=\"210\" width=\"400\"><path s
 SVGGraphic gfc = SVGGraphic.create(svg);
 gfc.setGraphicBounds(new Rectangle(50, 50, 100, 100));
 ```
+
+![SVG Bounds Image](SvgBounds.png)
 
 ## Converting Graphics to SVG
 Here is an example converting the graphics in a `JGraphicRoot` to an SVG file:
