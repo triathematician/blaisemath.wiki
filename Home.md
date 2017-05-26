@@ -7,8 +7,6 @@ Welcome to the *blaisemath* User Guide! This guide provides an overview of the m
 
 ## Change Logs
 * [[BlaiseCommon change log]]
-* [[BlaiseGestures change log]]
 * [[BlaiseGraphics change log]]
 * [[BlaiseGraphTheory change log]]
-* [[BlaiseSketch change log]]
 * [[BlaiseSVG change log]]
