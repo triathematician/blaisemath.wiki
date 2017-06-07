@@ -8,12 +8,12 @@
 - [0.3.3](/triathematician/blaisemath/milestone/38?closed=1) (25-May-2017)
    - Width/height parameters support non-integers
    - Fix mouse handling with SVG transform
-- [0.3.2](/triathematician/blaisemath/milestone/28?closed=1) (20-May-2017)
+- [0.3.2](/triathematician/blaisemath/milestone/37?closed=1) (20-May-2017)
    - Removed test code for rendering SVG graphic bounding box
    - Convenience methods to create SVG graphics directly from SVG strings
-- [0.3.1](/triathematician/blaisemath/milestone/28?closed=1) (20-May-2017)
+- [0.3.1](/triathematician/blaisemath/milestone/36?closed=1) (20-May-2017)
    - Allow import of SVG files without namespaces
-- [0.3.0](/triathematician/blaisemath/milestone/28?closed=1) (18-May-2017)
+- [0.3.0](/triathematician/blaisemath/milestone/34?closed=1) (18-May-2017)
    - Support specification of a bounding box to render SVG view box within
 
 ## Releases 0.2.*
