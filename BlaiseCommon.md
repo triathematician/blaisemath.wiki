@@ -17,6 +17,9 @@ The `util.converter` package includes utilities for converting objects between v
 ### Coordinate Utilities
 The `util.coordinate` package includes a thread safe class that manages a large class of points: `CoordinateManager`, and other classes helpful for working with this cache.
 
+## Geometry Utilities
+The `util.geom` package includes utilities for working with geometry components such as points and shapes.
+
 ### Event Utilities
 The `util.event` package contains utilities for working with Java events (has found in the `java.awt.event` package).
 
