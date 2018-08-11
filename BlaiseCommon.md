@@ -17,7 +17,7 @@ The `util.coordinate` package includes a thread safe class that manages a large 
 ### Encode Utilities
 The `util.encode` package includes definitions of `StringEncoder` and `StringDecoder` for converting objects to/from strings, as well as several implementations.
 
-## Geometry Utilities
+### Geometry Utilities
 The `util.geom` package includes utilities for working with geometry components such as points, shapes, and other classes in `java.awt.geom`.
 
 ### Swing Utilities
