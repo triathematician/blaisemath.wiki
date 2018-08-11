@@ -9,22 +9,22 @@ The `annotation` package includes general-purpose annotation classes.
 The `style` package defines a component `AttributeSet` that can be used for consolidating key-value information in a flexible format, somewhat similar to *cascading style sheets*. It also includes definitions of `Anchor` (for compass locations) and `Marker` (for defining shapes).
 
 ## Utilities
-The `util` package contains a collection of mostly unrelated utility classes, and has a wide range of applications. Most of the classes here are not related to each other.
-
-### Converter Utilities
-The `util.converter` package includes utilities for converting objects between various types.
+The packages under `com.googlecode.blaisemath.util` contain mostly unrelated capabilities with a wide range of applications.
 
 ### Coordinate Utilities
 The `util.coordinate` package includes a thread safe class that manages a large class of points: `CoordinateManager`, and other classes helpful for working with this cache.
 
-## Geometry Utilities
-The `util.geom` package includes utilities for working with geometry components such as points and shapes.
+### Encode Utilities
+The `util.encode` package includes definitions of `StringEncoder` and `StringDecoder` for converting objects to/from strings, as well as several implementations.
 
-### Event Utilities
-The `util.event` package contains utilities for working with Java events (has found in the `java.awt.event` package).
+## Geometry Utilities
+The `util.geom` package includes utilities for working with geometry components such as points, shapes, and other classes in `java.awt.geom`.
 
 ### Swing Utilities
 The `util.swing` package contains classes useful for working with swing components.
+
+### Type Utilities
+The `util.type` package contains utilities for working with types and Java reflection APIs.
 
 ### XML Utilities
 The `util.xml` package contains classes useful for converting objects to and from XML.
