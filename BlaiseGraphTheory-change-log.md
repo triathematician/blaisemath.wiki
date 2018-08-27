@@ -19,12 +19,8 @@
 - [#107](/triathematician/blaisemath/issues/107) Added the ability to specify a set of locked nodes that will not be repositioned during layout.
 
 ## 3.0.4-beta (16-May-2016)
-
-## 2.2.0 (TBR)
 - Improve performance of SpringLayout
 - Fix issue with how inherited styles were used for rendering
 - Quieter layout logging
 - Update to firestarter 1.3.0 and blaise-graphics 2.2.0
 - Add Matrices.java, removed dependency on separate math package
-
-## 2.1.1 (16-May-2016)
