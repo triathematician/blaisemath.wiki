@@ -7,6 +7,11 @@
    - *Work in progress*
 
 ## Releases 2.2.*
+- [2.2.20](/triathematician/blaisemath/milestone/44?closed=1)
+  - Added explicit animation flag to JGraphicComponent so that zoom operations can be easily done without zoom
+- [2.2.19](/triathematician/blaisemath/milestone/41?closed=1)
+  - UpdatingGraphicComposite utility class simplifies keeping composite graphics up to date
+- 2.2.18 skipped
 - [2.2.17](/triathematician/blaisemath/milestone/39?closed=1)
   - Fixed issue with JGraphicComponent zoomTo method improperly using component location
   - Support for floating-point icon location rendering, for smoother displays
