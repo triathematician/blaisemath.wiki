@@ -3,7 +3,7 @@
 - **blaise-svg** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg)
 
 ## Releases 0.3.*
-- [0.3.6](/triathematician/blaisemath/milestone/40?closed=1) (17-January-2018)
+- [0.3.6](/triathematician/blaisemath/milestone/42?closed=1) (17-January-2018)
    - Fixed issue with loading images with namespaces
 - [0.3.5](/triathematician/blaisemath/milestone/40?closed=1) (7-June-2017)
    - Fixed issue with clip for SVG graphics
