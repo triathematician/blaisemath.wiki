@@ -48,9 +48,10 @@
   - Style-related refactoring
   - Changed `Styles` get pattern
 #### [2.2.4](/triathematician/blaisemath/milestone/13?closed=1) (13-Jun-2016)
-  - Fix point synchronization issue
-  - Some code migration/refactoring
-#### 2.2.3 (2-Jun-2016)
+  - [#121](/triathematician/blaisemath/issues/121) Some code migration/refactoring
+  - [#120](/triathematician/blaisemath/issues/120) Fix additional coordinate synchronization issues
+#### [2.2.2](/triathematician/blaisemath/milestone/47?closed=1) (2-Jun-2016)
+  - [#118](/triathematician/blaisemath/issues/118) Fix issue with node cache in `DelegatingPointSetGraphic`
 #### [2.2.2](/triathematician/blaisemath/milestone/6?closed=1) (19-May-2016)
   - Fix issue with style rendering
 #### [2.2.1](/triathematician/blaisemath/milestone/4?closed=1) (1-May-2016)
