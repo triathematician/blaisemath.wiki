@@ -12,7 +12,8 @@
   - [#205](/triathematician/blaisemath/issues/205) Added explicit animation flag to JGraphicComponent so that zoom operations can be easily done without zoom
 #### [2.2.19](/triathematician/blaisemath/milestone/41?closed=1) (6-Sep-2017)
   - [#139](/triathematician/blaisemath/issues/139) UpdatingGraphicComposite utility class simplifies keeping composite graphics up to date
-#### 2.2.18 (12-Aug-2017)
+#### [2.2.18](/triathematician/blaisemath/milestone/46?closed=1) (12-Aug-2017)
+  - [#193](/triathematician/blaisemath/issues/193) Fix issue with PanAndZoomHandler tracking component insets
 #### [2.2.17](/triathematician/blaisemath/milestone/39?closed=1) (3-Jun-2017)
   - [#189](/triathematician/blaisemath/issues/189) Fixed issue with JGraphicComponent zoomTo method improperly using component location
   - [#190](/triathematician/blaisemath/issues/190) Support for floating-point icon location rendering, for smoother displays
