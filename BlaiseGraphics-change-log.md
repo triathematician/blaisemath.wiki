@@ -22,7 +22,7 @@
 - [2.2.15](/triathematician/blaisemath/milestone/33?closed=1) **(18-May-2017)**
   - [#180](/triathematician/blaisemath/issues/180) Fixed issue with styles/anchors in WrappedTextRenderer
   - [#182](/triathematician/blaisemath/issues/182) Fixed issue with scaling rectangles when target was not centered at (0,0) in PanAndZoomHandler
-#### [2.2.14](/triathematician/blaisemath/milestone/31?closed=1) **(11-May-2017)**
+- [2.2.14](/triathematician/blaisemath/milestone/31?closed=1) **(11-May-2017)**
   - Use proper font size in WrappedTextRenderer when automatically making text smaller
   - Fixed uncaught exceptions with null primitives in graphics
 - [2.2.13](/triathematician/blaisemath/milestone/32?closed=1) **(22-Mar-2017)**
