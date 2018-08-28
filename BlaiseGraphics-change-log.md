@@ -4,22 +4,23 @@
 
 ## Releases 2.3.*
 - [2.3.0](/triathematician/blaisemath/milestone/5)
+   - [#158](/triathematician/blaisemath/issues/158) Update to Java 8 and Guava 24+
    - *Work in progress*
 
 ## Releases 2.2.*
 - [2.2.20](/triathematician/blaisemath/milestone/44?closed=1)
-  - Added explicit animation flag to JGraphicComponent so that zoom operations can be easily done without zoom
+  - [#205](/triathematician/blaisemath/issues/205) Added explicit animation flag to JGraphicComponent so that zoom operations can be easily done without zoom
 - [2.2.19](/triathematician/blaisemath/milestone/41?closed=1)
-  - UpdatingGraphicComposite utility class simplifies keeping composite graphics up to date
+  - [#139](/triathematician/blaisemath/issues/139) UpdatingGraphicComposite utility class simplifies keeping composite graphics up to date
 - 2.2.18 skipped
 - [2.2.17](/triathematician/blaisemath/milestone/39?closed=1)
-  - Fixed issue with JGraphicComponent zoomTo method improperly using component location
-  - Support for floating-point icon location rendering, for smoother displays
+  - [#189](/triathematician/blaisemath/issues/189) Fixed issue with JGraphicComponent zoomTo method improperly using component location
+  - [#190](/triathematician/blaisemath/issues/190) Support for floating-point icon location rendering, for smoother displays
 - [2.2.16](/triathematician/blaisemath/milestone/35?closed=1) (19-May-2017)
-  - JGraphicComponent zoomTo respects component margin
+  - [#183](/triathematician/blaisemath/issues/183) JGraphicComponent zoomTo respects component margin
 - [2.2.15](/triathematician/blaisemath/milestone/33?closed=1)
-  - Fixed issue with styles/anchors in WrappedTextRenderer
-  - Fixed issue with scaling rectangles when target was not centered at (0,0) in PanAndZoomHandler
+  - [#180](/triathematician/blaisemath/issues/180) Fixed issue with styles/anchors in WrappedTextRenderer
+  - [#182](/triathematician/blaisemath/issues/182) Fixed issue with scaling rectangles when target was not centered at (0,0) in PanAndZoomHandler
 - [2.2.14](/triathematician/blaisemath/milestone/31?closed=1)
   - Use proper font size in WrappedTextRenderer when automatically making text smaller
   - Fixed uncaught exceptions with null primitives in graphics
