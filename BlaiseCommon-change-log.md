@@ -2,6 +2,16 @@
 
 - **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
 
+## 0.4
+- *work in progress*
+- [#159](/triathematician/blaisemath/issues/159) 
+- [#161](/triathematician/blaisemath/issues/161) 
+- [#124](/triathematician/blaisemath/issues/194) 
+- [#195](/triathematician/blaisemath/issues/195) 
+- [#201](/triathematician/blaisemath/issues/201) 
+- [#211](/triathematician/blaisemath/issues/211) 
+- [#212](/triathematician/blaisemath/issues/212) 
+
 ## 0.3
 
 #### [0.3.6](/triathematician/blaisemath/milestone/51?closed=1) (14-Nov-2018)
