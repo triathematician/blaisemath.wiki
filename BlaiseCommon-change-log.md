@@ -4,7 +4,7 @@
 
 ## 0.4
 - *work in progress*
-- [#159](/triathematician/blaisemath/issues/159) 
+- [#159](/triathematician/blaisemath/issues/159) Updated libraries to Java 8 (streams) and Guava 25+
 - [#161](/triathematician/blaisemath/issues/161) 
 - [#124](/triathematician/blaisemath/issues/194) 
 - [#195](/triathematician/blaisemath/issues/195) 
