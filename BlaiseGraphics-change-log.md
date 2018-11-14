@@ -9,9 +9,9 @@
 
 ## Releases 2.2.*
 - [2.2.21](/triathematician/blaisemath/milestone/49?closed=1) **(14-Nov-2018)**
-  - [#197](/triathematician/blaisemath/issues/197)
-  - [#208](/triathematician/blaisemath/issues/208)
-  - [#213](/triathematician/blaisemath/issues/213)
+  - [#197](/triathematician/blaisemath/issues/197) Updated WrappedTextRenderer bounding box code to provide a better approximation of text bounds
+  - [#208](/triathematician/blaisemath/issues/208) Added change events for transform on JGraphicComponent
+  - [#213](/triathematician/blaisemath/issues/213) Patched issue rendering dotted lines at high resolution
 - [2.2.20](/triathematician/blaisemath/milestone/44?closed=1) **(27-Aug-2018)**
   - [#205](/triathematician/blaisemath/issues/205) Added explicit animation flag to JGraphicComponent so that zoom operations can be easily done without zoom
 - [2.2.19](/triathematician/blaisemath/milestone/41?closed=1) **(6-Sep-2017)**
