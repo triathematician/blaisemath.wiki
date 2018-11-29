@@ -8,7 +8,7 @@
    - [#158](/triathematician/blaisemath/issues/158) Update to Java 8 and Guava 24+
 
 ## Releases 2.2.*
-- [2.2.22](/triathematician/blaisemath/milestone/49?closed=1) **(29-Nov-2018)**
+- [2.2.22](/triathematician/blaisemath/milestone/50?closed=1) **(29-Nov-2018)**
   - [#216](/triathematician/blaisemath/issues/216) Fixed issue where WrappedTextRenderer would sometimes skip the last character of a string
 - [2.2.21](/triathematician/blaisemath/milestone/49?closed=1) **(14-Nov-2018)**
   - [#197](/triathematician/blaisemath/issues/197) Updated WrappedTextRenderer bounding box code to provide a better approximation of text bounds
