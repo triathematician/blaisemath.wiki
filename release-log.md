@@ -19,7 +19,7 @@
 ### 2019-07-24
 - blaise-common 1.0.4
 - blaise-json 1.0.3
-- blaise-graphics 
-- blaise-graphics-ui
-- blaise-graph-theory
-- blaise-graph-theory-ui
+- blaise-graphics 3.0.5/3.0.6
+- blaise-graphics-ui 3.0.6
+- blaise-graph-theory 4.0.2
+- blaise-graph-theory-ui 4.0.2
