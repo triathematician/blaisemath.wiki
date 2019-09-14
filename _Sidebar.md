@@ -6,7 +6,7 @@
     - [[Modifying the Canvas|blaise-graphics#modifying-the-canvas]]
     - [[Selecting Graphics|blaise-graphics#selecting-graphics]]
     - [[Using blaise-graphics-ui|blaise-graphics-ui]]
+* [[Using blaise-svg|blaise-svg]]
 * [[Using blaise-graph-theory|blaise-graph-theory]]
     - [[Using blaise-graph-theory-ui|blaise-graph-theory-ui]]
-* [[Using blaise-svg|blaise-svg]]
 * [[Reference]]
