@@ -1,4 +1,4 @@
-# BlaiseSVG change log
+# blaise-svg change log
 
 - **blaise-svg** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg)
 
