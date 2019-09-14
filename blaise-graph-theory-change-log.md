@@ -1,7 +1,7 @@
-# BlaiseGraphTheory change log
+# blaise-graph-theory change log
 
 - **blaise-graphtheory3** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphtheory3/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphtheory3)
-- **blaise-graphtheory** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphtheory/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphtheory)
+- **blaise-graph-theory** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graph-theory/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graph-theory)
 
 ## 3.0.9-beta (8-Jan-2017)
 - [#207](/triathematician/blaisemath/issues/207) Update deprecated Guava executor API.
