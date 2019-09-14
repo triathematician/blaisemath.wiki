@@ -1,10 +1,18 @@
 # User Guide
 
-Welcome to the *blaisemath* User Guide! This guide provides an overview of the main components of the Java packages that are part of the project.
+Welcome to the *blaisemath* User Guide! This guide provides an overview of the main components of the Java packages that are part of the project. The latest versions of the code are all written for Java 11. For use with older versions of Java, see [[java-8]].
 
-* [[BlaiseCommon]]: Common utility library.
-* [[BlaiseGraphics]]: Makes it easy to create, render, and interact with custom graphics.
-* [[BlaiseSVG]]: Convert Blaise graphics to/from SVG.
+* [[blaise-common]]:
+* [[blaise-json]]:
+* [[blaise-graphics]]:
+* [[blaise-graphics-ui]]:
+* [[blaise-svg]]:
+
+* [[blaise-graph-theory]]:
+* [[blaise-graph-theory-ui]]:
+
+## Java 8 Support
+See [[java-8]].
 
 ## Change Logs
 * [[BlaiseCommon change log]]
