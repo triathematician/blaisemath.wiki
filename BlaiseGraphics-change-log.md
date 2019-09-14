@@ -1,9 +1,9 @@
-# BlaiseGraphics change log
+# blaise-graphics change log
 
 - **blaise-graphics** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-graphics)
 
-## Releases 2.3.*
-#### [2.3.0](/triathematician/blaisemath/milestone/5)
+## Releases 3.0.*
+#### [3.0.0](/triathematician/blaisemath/milestone/5)
    - *Work in progress*
    - [#158](/triathematician/blaisemath/issues/158) Update to Java 8 and Guava 24+
 
