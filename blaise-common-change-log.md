@@ -2,9 +2,9 @@
 
 - **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
 
-## 0.4
+## 1.0.x
 - *work in progress*
-- [#159](/triathematician/blaisemath/issues/159) Updated libraries to Java 8 (streams) and Guava 25+
+- [#159](/triathematician/blaisemath/issues/159) Updated libraries to Java 11 and Guava 28+
 - [#161](/triathematician/blaisemath/issues/161) 
 - [#124](/triathematician/blaisemath/issues/194) 
 - [#195](/triathematician/blaisemath/issues/195) 
