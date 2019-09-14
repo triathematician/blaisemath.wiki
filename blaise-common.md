@@ -1,6 +1,6 @@
-# Using BlaiseCommon
+# Using blaise-common
 
-*BlaiseCommon* is a utility library primarily built for use in other Blaise libraries, but can be used for other purposes as well. Each package in the library provides a collection of useful classes (not necessarily related). Blaise Common makes extensive use of the [guava utility library](https://github.com/google/guava).
+*blaise-common* is a utility library primarily built for use in other Blaise libraries, but can be used for other purposes as well. Each package in the library provides a collection of useful classes (not necessarily related). Blaise Common makes extensive use of the [guava utility library](https://github.com/google/guava).
 
 ## Annotations
 The `annotation` package includes general-purpose annotation classes.
