@@ -11,6 +11,7 @@
 - [#201](/triathematician/blaisemath/issues/201) 
 - [#211](/triathematician/blaisemath/issues/211) 
 - [#212](/triathematician/blaisemath/issues/212) 
+- [#230](/triathematician/blaisemath/issues/230) 
 
 ## 0.3
 
