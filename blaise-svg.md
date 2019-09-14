@@ -1,6 +1,8 @@
-# Using BlaiseSVG
+# Using blaise-svg
 
-*BlaiseSVG* is a library built on [[BlaiseGraphics]] for converting Java graphics objects to/from SVG.
+*blaise-svg* is a library built on [[blaise-graphics]] for converting Java graphics objects to/from SVG.
+
+- **blaise-svg** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg) [changes](https://github.com/triathematician/blaisemath/wiki/blaise-svg-change-log)
 
 ## Hello World Example
 Here is a sample SVG:
@@ -32,7 +34,7 @@ SVGGraphicComponent comp = SVGGraphicComponent.create(root);
 ```
 
 ## View Boxes and Graphic Bounds
-SVG graphics can also be added to the more general `JGraphicComponent`. BlaiseSVG allows you to transform and scale an SVG to a target location on the canvas, respecting and extending the SVG *view box* and *width*/*height* parameters. When creating the graphic from the SVG string, if the view box and width/height has been set, the graphic will scale the view box (in the SVG file coordinates) to the rectangle `(0, 0, width, height)` on the blaise canvas. After the fact, you can also explicitly set the bounding box where the graphic will be shown:
+SVG graphics can also be added to the more general `JGraphicComponent`. blaise-svg allows you to transform and scale an SVG to a target location on the canvas, respecting and extending the SVG *view box* and *width*/*height* parameters. When creating the graphic from the SVG string, if the view box and width/height has been set, the graphic will scale the view box (in the SVG file coordinates) to the rectangle `(0, 0, width, height)` on the blaise canvas. After the fact, you can also explicitly set the bounding box where the graphic will be shown:
 ```java
 String svg = "<svg viewBox=\"75 0 150 200\" height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
 SVGGraphic gfc = SVGGraphic.create(svg);
