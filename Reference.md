@@ -10,8 +10,6 @@
 |graph theory|**blaise-graph-theory**|Graph definitions and algorithms.|`blaise-common`|
 |graph theory|**blaise-graph-theory-ui**|Swing UI components for blaise-graph-theory.|`blaise-graph-theory`, `blaise-graphics-ui`|
 |graphics|**blaise-svg**|Utilities for working with SVG, and for converting SVG to/from Java2D graphics.|`blaise-graphics`|
-|SVG/Drawing|**BlaiseGestures**|Provides mouse gestures for use with the Blaise graphics canvas. _Under development_.|`blaise-graphics`, `bsaf`|
-|SVG/Drawing|**BlaiseSketch**|Basic drawing tool based on the blaise stack. _Under development_.|`blaise-gestures`, `blaise-svg`, `snake-yaml`|
 
 # Related Projects
 * <https://github.com/triathematician/firestarter>
