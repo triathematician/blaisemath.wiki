@@ -14,7 +14,10 @@ Welcome to the *blaisemath* User Guide! This guide provides an overview of the m
 See [[java-8]].
 
 ## Change Logs
-* [[BlaiseCommon change log]]
-* [[BlaiseGraphics change log]]
-* [[BlaiseGraphTheory change log]]
-* [[BlaiseSVG change log]]
+* [[blaise-common change log]]
+* [[blaise-json change log]]
+* [[blaise-graphics change log]]
+* [[blaise-graphics-ui change log]]
+* [[blaise-svg change log]]
+* [[blaise-graph-theory change log]]
+* [[blaise-graph-theory-ui change log]]
