@@ -1,4 +1,4 @@
-# BlaiseCommon change log
+# blaise-common change log
 
 - **blaise-common** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-common)
 
