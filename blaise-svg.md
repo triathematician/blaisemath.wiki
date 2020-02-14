@@ -12,13 +12,13 @@ Here is a sample SVG:
 </svg>
 ```
 
-The library includes utilities for loading in XML files, and for rendering them on Swing components. The `SVGGraphicComponent` can be used to render a single SVG:
+The library includes utilities for loading in XML files, and for rendering them on Swing components. The `SvgGraphicComponent` can be used to render a single SVG on a Swing component:
 ```java
 try {
   String svg = "<svg height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
   SvgRoot root = SvgIo.read(svg);
-  SvgElementGraphic comp = SvgElementGraphic.create(root);
-  canvas.addGraphic(comp);
+  SvgGraphicComponent comp = SvgGraphicComponent.create(root);
+  panel.add(comp);
 } catch (IOException ex) {
   // handle
 }
@@ -27,10 +27,10 @@ Note that the SVG load command throws an exception if the SVG is invalid, so thi
 
 ![Hello World SVG Image](HelloWorldSvg.png)
 
-`SvgElementGraphic` also has a factory method that makes this even easier:
+`SvgGraphicComponent` also has a factory method that makes this even easier:
 ```java
 String svg = "<svg height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
-SvgElementGraphic comp = SvgElementGraphic.create(svg);
+SvgGraphicComponent comp = SvgGraphicComponent.create(svg);
 ```
 
 ## View Boxes and Graphic Bounds
