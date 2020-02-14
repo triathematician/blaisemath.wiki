@@ -1,4 +1,4 @@
-# Using blaise-svg
+# Using blaise-svg (version 1.x)
 
 *blaise-svg* is a library built on [[blaise-graphics]] for converting Java graphics objects to/from SVG.
 
@@ -16,9 +16,9 @@ The library includes utilities for loading in XML files, and for rendering them 
 ```java
 try {
   String svg = "<svg height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
-  SVGRoot root = SVGRoot.load(svg);
-  SVGGraphicComponent comp = new SVGGraphicComponent(root);
-  // now add this component to the UI
+  SvgRoot root = SvgIo.read(svg);
+  SvgElementGraphic comp = SvgElementGraphic.create(root);
+  canvas.addGraphic(comp);
 } catch (IOException ex) {
   // handle
 }
@@ -27,10 +27,10 @@ Note that the SVG load command throws an exception if the SVG is invalid, so thi
 
 ![Hello World SVG Image](HelloWorldSvg.png)
 
-`SVGGraphicComponent` also has a factory method that makes this even easier:
+`SvgElementGraphic` also has a factory method that makes this even easier:
 ```java
 String svg = "<svg height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
-SVGGraphicComponent comp = SVGGraphicComponent.create(root);
+SvgElementGraphic comp = SvgElementGraphic.create(svg);
 ```
 
 ## View Boxes and Graphic Bounds
