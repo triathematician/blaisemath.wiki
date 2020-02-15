@@ -36,6 +36,13 @@ String svg = "<svg height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\
 SvgGraphicComponent comp = SvgGraphicComponent.create(svg);
 ```
 
+### Icons
+SVG content can be drawn within an icon as well. The result can be added to a label and will have no interactive elements.
+```java
+String svg = "<svg height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
+SvgIcon icon = SvgIcon.create(svg);
+```
+
 ### View Boxes and Graphic Bounds
 SVG graphics can also be added to the more general `JGraphicComponent`. blaise-svg allows you to transform and scale an SVG to a target location on the canvas, respecting and extending the SVG *view box* and *width*/*height* parameters. When creating the graphic from the SVG string, if the view box and width/height has been set, the graphic will scale the view box (in the SVG file coordinates) to the rectangle `(0, 0, width, height)` on the blaise canvas. After the fact, you can also explicitly set the bounding box where the graphic will be shown:
 ```java
