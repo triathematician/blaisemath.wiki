@@ -5,7 +5,7 @@
 - **blaise-svg** [![Maven Central](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg/badge.svg)](https://maven-badges.herokuapp.com/maven-central/com.googlecode.blaisemath/blaise-svg) [changes](https://github.com/triathematician/blaisemath/wiki/blaise-svg-change-log)
 
 ## Rendering SVG on Swing Components
-The library includes utilities for loading in XML files and for rendering them on Swing components in three ways:
+The library (`com.googlecode.blaisemath.svg.swing`) includes utilities for loading in XML files and for rendering them on Swing components in three ways:
 - Render SVG on an icon (`SvgIcon`).
 - Render SVG on a dedicated Swing component (`SvgGraphicComponent`).
 - Render SVG as a graphic within a Blaise graphics component (`SvgGraphicElement`).
