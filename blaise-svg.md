@@ -47,7 +47,7 @@ If the SVG is valid, this will create a new component with the SVG graphic cente
 The main difference between this approach and the above is that `SvgGraphicComponent` has some support for interactivity, e.g. highlighting content on mouse-over, mouse-click support, etc. whereas `SvgIcon` has no interactivity.
 
 ### SvgGraphicElement
-SVG graphics can also be added to the more general `JGraphicComponent` using `SvgGraphicElement`. blaise-svg allows you to transform and scale an SVG to a target location on the canvas, respecting and extending the SVG *view box* and *width*/*height* parameters. When creating the graphic from the SVG string, if the view box and width/height has been set, the graphic will scale the view box (in the SVG file coordinates) to the rectangle `(0, 0, width, height)` on the blaise canvas. After the fact, you can also explicitly set the bounding box where the graphic will be shown:
+SVG graphics can also be added to the more general `JGraphicComponent` using `SvgGraphicElement`. blaise-svg allows you to position an SVG at an arbitrary location on the canvas:
 ```java
 String svg = "<svg viewBox=\"75 0 150 200\" height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
 SvgElementGraphic gfc = SvgElementGraphic.create(svg);
@@ -55,8 +55,19 @@ gfc.setGraphicBounds(new Rectangle(50, 50, 100, 100));
 JGraphicComponent gc = new JGraphicComponent();
 gc.addGraphic(gfc);
 ```
-
 ![SVG Bounds Image](SvgBounds.png)
+
+#### Understanding SVG Coordinate Systems with Blaise
+SVG graphics are assumed to be rendered on a canvas within a *viewport* defined by its "width" and "height" parameters; anything outside this is clipped, so the region of visible content has bounds `[0, 0, width, height]`. If the *viewbox* parameter is also supplied, it defines an explicit coordinate system for the SVG content. This content will then be scaled to the viewport by *cropping* the content within the viewbox and *scaling* the content so the viewbox fits within the viewport. If the viewbox is omitted, it is assumed to be the same as the viewport, i.e. `[0, 0, width, height]`. There are a few caveats here:
+- By default, the mapping will fit the entire viewbox inside the viewport if their aspect ratios differ.
+- If the `preserveAspectRatio` attribute is set to "none", it will stretch the viewbox to the entire viewport.
+- Additional parameters can be used to change the mapping, e.g. to align viewbox on the top/left/right/bottom of the viewport, or to stretch the viewbox so it is just big enough to cover all of the viewport.
+- See https://www.sarasoueidan.com/blog/svg-coordinate-systems/ for a good thorough discussion of these parameters.
+
+When rendering SVG content on Swing using the above methods, the viewport is determined slightly differently:
+- When rendering content as an icon (`SvgIcon`), the viewport is defined by the icon's width and height; these are set when updating SVG content, but may be overridden.
+- When rendering SVG content on a panel (`SvgGraphicComponent`), the viewport is defined by the component's dimensions and location. The component's preferred size is updated when SVG content is updated; in other cases, the SVG content will stretch to fit the component.
+- When rendering SVG content as a graphic element (`SvgGraphicElement`), the viewport defaults to the SVG's viewport, but may be overridden to position the content elsewhere.
 
 ### Error Conditions
 Any factory method or method that accepts and processes SVG text will throw an `IOException` if the SVG is invalid or not supported by the library.
