@@ -57,7 +57,7 @@ gc.addGraphic(gfc);
 ```
 ![SVG Bounds Image](SvgBounds.png)
 
-#### Understanding SVG Coordinate Systems with Blaise
+### Understanding SVG Coordinate Systems with Blaise
 SVG graphics are assumed to be rendered on a canvas within a *viewport* defined by its "width" and "height" parameters; anything outside this is clipped, so the region of visible content has bounds `[0, 0, width, height]`. If the *viewbox* parameter is also supplied, it defines an explicit coordinate system for the SVG content. This content will then be scaled to the viewport by *cropping* the content within the viewbox and *scaling* the content so the viewbox fits within the viewport. If the viewbox is omitted, it is assumed to be the same as the viewport, i.e. `[0, 0, width, height]`. There are a few caveats here:
 - By default, the mapping will fit the entire viewbox inside the viewport if their aspect ratios differ.
 - If the `preserveAspectRatio` attribute is set to "none", it will stretch the viewbox to the entire viewport.
@@ -68,6 +68,12 @@ When rendering SVG content on Swing using the above methods, the viewport is det
 - When rendering content as an icon (`SvgIcon`), the viewport is defined by the icon's width and height; these are set when updating SVG content, but may be overridden.
 - When rendering SVG content on a panel (`SvgGraphicComponent`), the viewport is defined by the component's dimensions and location. The component's preferred size is updated when SVG content is updated; in other cases, the SVG content will stretch to fit the component.
 - When rendering SVG content as a graphic element (`SvgRootGraphic`), the viewport defaults to the SVG's viewport, but may be overridden to position the content elsewhere.
+
+### Notes on Rendering Pipeline
+To render SVG content on the canvas, three steps are taken:
+- Read SVG text content into Java objects (`xml` package)
+- Convert Java objects to graphics primitives and style objects (`reader` package)
+- Add primitive content to graphics canvas (`reader` and `swing` packages)
 
 ### Error Conditions
 Any factory method or method that accepts and processes SVG text will throw an `IOException` if the SVG is invalid or not supported by the library.
