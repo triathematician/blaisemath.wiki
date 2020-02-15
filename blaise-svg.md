@@ -8,7 +8,7 @@
 The library (`com.googlecode.blaisemath.svg.swing`) includes utilities for loading in XML files and for rendering them on Swing components in three ways:
 - Render SVG on an icon (`SvgIcon`).
 - Render SVG on a dedicated Swing component (`SvgGraphicComponent`).
-- Render SVG as a graphic within a Blaise graphics component (`SvgGraphicElement`).
+- Render SVG as a graphic within a Blaise graphics component (`SvgRootGraphic`).
 Examples of each are below, for the following example SVG:
 ```svg
 <svg height="210" width="400">
@@ -46,11 +46,11 @@ If the SVG is valid, this will create a new component with the SVG graphic cente
 
 The main difference between this approach and the above is that `SvgGraphicComponent` has some support for interactivity, e.g. highlighting content on mouse-over, mouse-click support, etc. whereas `SvgIcon` has no interactivity.
 
-### SvgGraphicElement
-SVG graphics can also be added to the more general `JGraphicComponent` using `SvgGraphicElement`. blaise-svg allows you to position an SVG at an arbitrary location on the canvas:
+### SvgRootGraphic
+SVG graphics can also be added to the more general `JGraphicComponent` using `SvgRootGraphic`. blaise-svg allows you to position an SVG at an arbitrary location on the canvas:
 ```java
 String svg = "<svg viewBox=\"75 0 150 200\" height=\"210\" width=\"400\"><path style=\"fill:#ff0000\" d=\"M150 0 L75 200 L225 200 Z\"/></svg>";
-SvgElementGraphic gfc = SvgElementGraphic.create(svg);
+SvgRootGraphic gfc = SvgRootGraphic.create(svg);
 gfc.setGraphicBounds(new Rectangle(50, 50, 100, 100));
 JGraphicComponent gc = new JGraphicComponent();
 gc.addGraphic(gfc);
@@ -67,7 +67,7 @@ SVG graphics are assumed to be rendered on a canvas within a *viewport* defined 
 When rendering SVG content on Swing using the above methods, the viewport is determined slightly differently:
 - When rendering content as an icon (`SvgIcon`), the viewport is defined by the icon's width and height; these are set when updating SVG content, but may be overridden.
 - When rendering SVG content on a panel (`SvgGraphicComponent`), the viewport is defined by the component's dimensions and location. The component's preferred size is updated when SVG content is updated; in other cases, the SVG content will stretch to fit the component.
-- When rendering SVG content as a graphic element (`SvgGraphicElement`), the viewport defaults to the SVG's viewport, but may be overridden to position the content elsewhere.
+- When rendering SVG content as a graphic element (`SvgRootGraphic`), the viewport defaults to the SVG's viewport, but may be overridden to position the content elsewhere.
 
 ### Error Conditions
 Any factory method or method that accepts and processes SVG text will throw an `IOException` if the SVG is invalid or not supported by the library.
